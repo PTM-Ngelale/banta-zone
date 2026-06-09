@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Archivo+Narrow:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#28283d",
+                    "inverse-on-surface": "#2f2e43",
+                    "on-tertiary-fixed-variant": "#3b4665",
+                    "primary-container": "#fc536d",
+                    "on-surface-variant": "#e2bebf",
+                    "primary-fixed-dim": "#ffb2b7",
+                    "on-error-container": "#ffdad6",
+                    "error": "#ffb4ab",
+                    "primary-fixed": "#ffdadb",
+                    "surface-tint": "#ffb2b7",
+                    "on-error": "#690005",
+                    "surface-container": "#1e1e32",
+                    "tertiary": "#bbc5eb",
+                    "surface-variant": "#333348",
+                    "secondary-fixed": "#d5e3ff",
+                    "secondary-fixed-dim": "#a9c8fc",
+                    "on-secondary-container": "#9bbaee",
+                    "on-tertiary": "#252f4d",
+                    "on-primary-container": "#5b0017",
+                    "on-primary-fixed-variant": "#91002b",
+                    "surface-container-lowest": "#0c0c1f",
+                    "inverse-primary": "#b71d3f",
+                    "tertiary-fixed-dim": "#bbc5eb",
+                    "primary": "#ffb2b7",
+                    "outline-variant": "#5a4042",
+                    "on-primary-fixed": "#40000e",
+                    "surface-bright": "#37374d",
+                    "on-secondary-fixed-variant": "#274774",
+                    "inverse-surface": "#e2e0fc",
+                    "on-tertiary-fixed": "#0f1a37",
+                    "surface-container-highest": "#333348",
+                    "on-primary": "#67001c",
+                    "on-secondary": "#09305c",
+                    "secondary": "#a9c8fc",
+                    "on-tertiary-container": "#1e2946",
+                    "on-secondary-fixed": "#001b3c",
+                    "on-background": "#e2e0fc",
+                    "background": "#111125",
+                    "error-container": "#93000a",
+                    "on-surface": "#e2e0fc",
+                    "surface-container-low": "#1a1a2e",
+                    "surface": "#111125",
+                    "tertiary-container": "#8590b3",
+                    "tertiary-fixed": "#dae1ff",
+                    "surface-dim": "#111125",
+                    "secondary-container": "#294a77",
+                    "outline": "#a9898a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "unit": "4px",
+                    "xl": "32px",
+                    "md": "16px",
+                    "sm": "8px",
+                    "gutter": "12px",
+                    "container-margin": "16px",
+                    "lg": "24px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Archivo Narrow"],
+                    "body-lg": ["Archivo Narrow"],
+                    "headline-md": ["Anton"],
+                    "headline-lg": ["Anton"],
+                    "body-md": ["Archivo Narrow"],
+                    "label-lg": ["Archivo Narrow"],
+                    "display": ["Anton"],
+                    "title-lg": ["Archivo Narrow"],
+                    "headline-lg-mobile": ["Anton"]
+            },
+            "fontSize": {
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "26px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "36px", "letterSpacing": "0.03em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "22px", "fontWeight": "400"}],
+                    "label-lg": ["14px", {"lineHeight": "18px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display": ["48px", {"lineHeight": "48px", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                    "title-lg": ["20px", {"lineHeight": "24px", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "32px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .banter-glow {
+            box-shadow: 0 0 40px -10px rgba(233, 69, 96, 0.4);
+        }
+        .text-neon-green {
+            color: #25D366;
+            text-shadow: 0 0 10px rgba(37, 211, 102, 0.3);
+        }
+        .bg-whatsapp {
+            background-color: #25D366;
+        }
+        .glass-dark {
+            background: rgba(22, 33, 62, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(37, 37, 69, 0.5);
+        }
+        .stadium-gradient {
+            background: radial-gradient(circle at top right, #16213E 0%, #111125 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md overflow-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- Screen Wrapper (390x844px context) -->
+<main class="relative w-full max-w-[390px] h-[844px] mx-auto overflow-hidden stadium-gradient flex flex-col items-center p-md">
+<!-- Header / Close Action -->
+<header class="w-full flex justify-between items-center mb-lg">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-high transition-transform active:scale-90">
+<span class="material-symbols-outlined text-on-surface" data-icon="close">close</span>
+</button>
+<h1 class="font-display text-headline-md tracking-tighter text-primary italic">BANTER CARD</h1>
+<div class="w-10 h-10"></div> <!-- Spacer -->
+</header>
+<!-- The Banter Card (Main Content) -->
+<section class="relative w-full aspect-[4/5] rounded-xl overflow-hidden border border-outline-variant bg-surface-container-low banter-glow flex flex-col" id="shareable-card">
+<!-- Dynamic Background Image -->
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-40 mix-blend-overlay" data-alt="A cinematic, low-angle shot of a crowded football stadium at night, with bright floodlights creating a hazy neon atmosphere. The scene is dominated by deep blues and shadowy nocturnal tones, with vibrant red flares lighting up sections of the cheering crowd. The atmosphere is high-octane and electric, capturing the aggressive energy of an African football derby under intense artificial lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDot_RRFKDzgZokF84mpzyLhP3T4o-9IxvjoTAc8IMNAtI7fG5aXVXKOqI1mpA9nUOGxwv-V_4N2X8y_PXtsmlAMSu9k-SchU8sAPAm8qoB0Z8w1jcigAzbltx8dsDm8-zJqBu9NjSsTAJFIm1VP4u2Wn85S4IlNHE9LS4GDM23S095nqsYIW2mzh8RK1l595gnuiQdnmm57i6j8Stp1JbW3vwNH2rX-E5UcnakkqwFbWsvyYu3WNXb9pGmjoD_RA6WX8isfjF1iI95"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+<!-- Card Content Overlay -->
+<div class="relative z-10 flex-1 flex flex-col p-lg justify-between">
+<!-- Match Result Row -->
+<div class="flex items-center justify-between">
+<div class="flex flex-col items-center gap-xs">
+<div class="w-16 h-16 rounded-full bg-surface-container-high border-2 border-primary-container p-xs flex items-center justify-center shadow-lg">
+<img class="w-full h-full object-contain" data-alt="A bold, minimalist football club crest featuring a stylized lion in bright neon red and gold against a dark shield. The design is modern, sharp, and aggressive, fitting a high-contrast sports brand aesthetic. The lighting is focused, making the red elements pop with a digital glow." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqYVhubpHJ3JZ52J3AJZRBBTJFu_KmLBOa20AP7JSmQp3OZz--6taISCePQrQ3Ebd0b8pBTxV9McXZnd3rTHV3eK_0aG7kUoHnr09nEHN8gJJieo2YCSLGG8u0RWNN4apnkVbd2xbeFtlUL7FO36oXrRXzqzMCpodfpYFntzdAraviaWkF3ix4uJSn1PPUVX8osxw4c325SLOZGzcOtc7sqxxKNv_ZBUIUgcVIgWrkgUMIzrl0gfUtxnUH-4QyckWT10Ggj_5qKAZD"/>
+</div>
+<span class="font-label-lg text-label-lg uppercase tracking-widest text-on-surface">KINGS</span>
+</div>
+<div class="flex flex-col items-center">
+<div class="font-display text-display text-on-background flex items-baseline gap-xs">
+<span class="text-primary">3</span>
+<span class="text-outline-variant text-headline-md">—</span>
+<span>0</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-[0.2em] font-bold">FULL TIME</span>
+</div>
+<div class="flex flex-col items-center gap-xs">
+<div class="w-16 h-16 rounded-full bg-surface-container-high border border-outline-variant p-xs flex items-center justify-center opacity-70">
+<img class="w-full h-full object-contain" data-alt="A minimalist football logo with a geometric eagle head in silver and electric blue, set against a circular dark background. The style is clean and professional, using cool tones to contrast with the primary red of the application. The image has a metallic finish reflecting stadium light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCc9cc52KVEIA49n-0bND0LTieUOYYARClFrUp-fJfz6eeUKyAf4Rs9kUOyi_6_wjjBaLaQ0AziQH0qjGkJtA2sf93w90BhAljzwrZ37_V_sLTRB7kRCyzrNlHVdv5N0hvSurEMoMvEFoOZTMp8-2C5M6EdyCB9HnQU0YCgRCM2f1I4J0U8HEStuRlwGgoyfMSiuzYwDT6RlFMFSROTOkRCHBppNYMTj24b-FR5v97242uY6yhVzRUA9xlMtD8orx80ktfyoFT0_lqk"/>
+</div>
+<span class="font-label-lg text-label-lg uppercase tracking-widest text-on-surface-variant">UNITED</span>
+</div>
+</div>
+<!-- Top Banter Quote -->
+<div class="my-lg">
+<div class="inline-flex px-sm py-xs bg-primary text-on-primary font-label-sm text-label-sm font-bold mb-xs skew-x-[-12deg]">
+                        TOP BANTER
+                    </div>
+<blockquote class="font-display text-headline-lg italic leading-[0.9] uppercase text-on-surface-bright">
+                        "LIONS DON'T <br/>
+<span class="text-primary-container">EAT BIRDS...</span> <br/>
+                        THEY JUST <br/>
+                        RETIRE THEM."
+                    </blockquote>
+</div>
+<!-- Footer of Card -->
+<div class="flex justify-between items-end border-t border-outline-variant/30 pt-md">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">POSTED BY</span>
+<span class="font-title-lg text-title-lg text-on-surface">Oluwa_Striker</span>
+</div>
+<div class="flex flex-col items-end">
+<div class="flex items-center gap-xs mb-xs">
+<span class="material-symbols-outlined text-primary text-[18px]" data-icon="local_fire_department" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<span class="font-label-lg text-label-lg text-primary font-bold">99+ ROASTS</span>
+</div>
+<span class="font-display text-headline-md italic tracking-tighter text-outline opacity-40">BANTAZONE</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Action Area (Footer) -->
+<footer class="mt-auto w-full flex flex-col gap-md pb-xl">
+<p class="text-center font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Download to roast your rivals</p>
+<button class="bg-whatsapp w-full h-16 flex items-center justify-center gap-md rounded-xl active:scale-95 transition-all shadow-[0_8px_24px_rgba(37,211,102,0.2)] group">
+<div class="w-8 h-8 flex items-center justify-center">
+<svg class="w-full h-full fill-white" viewbox="0 0 24 24">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.94 3.659 1.437 5.63 1.438h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path>
+</svg>
+</div>
+<span class="font-display text-headline-md text-white uppercase tracking-wider group-hover:tracking-[0.15em] transition-all">SHARE TO WHATSAPP</span>
+</button>
+<button class="w-full flex items-center justify-center gap-sm text-on-surface-variant py-sm active:opacity-50">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+<span class="font-label-lg text-label-lg uppercase">Save to gallery</span>
+</button>
+</footer>
+</main>
+<!-- Simple Sparkle Background Animation Script -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const main = document.querySelector('main');
+            for(let i = 0; i < 15; i++) {
+                const sparkle = document.createElement('div');
+                sparkle.className = 'absolute bg-primary rounded-full blur-[1px] opacity-20 pointer-events-none';
+                const size = Math.random() * 4 + 2;
+                sparkle.style.width = `${size}px`;
+                sparkle.style.height = `${size}px`;
+                sparkle.style.left = `${Math.random() * 100}%`;
+                sparkle.style.top = `${Math.random() * 100}%`;
+                
+                main.appendChild(sparkle);
+                
+                animateSparkle(sparkle);
+            }
+
+            function animateSparkle(el) {
+                const duration = Math.random() * 3000 + 2000;
+                el.animate([
+                    { opacity: 0.1, transform: 'scale(1)' },
+                    { opacity: 0.4, transform: 'scale(1.5)' },
+                    { opacity: 0.1, transform: 'scale(1)' }
+                ], {
+                    duration: duration,
+                    iterations: Infinity,
+                    easing: 'ease-in-out'
+                });
+            }
+        });
+    </script>
+</body></html>

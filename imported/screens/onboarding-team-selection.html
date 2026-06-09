@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Archivo+Narrow:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#28283d",
+                    "inverse-on-surface": "#2f2e43",
+                    "on-tertiary-fixed-variant": "#3b4665",
+                    "primary-container": "#fc536d",
+                    "on-surface-variant": "#e2bebf",
+                    "primary-fixed-dim": "#ffb2b7",
+                    "on-error-container": "#ffdad6",
+                    "error": "#ffb4ab",
+                    "primary-fixed": "#ffdadb",
+                    "surface-tint": "#ffb2b7",
+                    "on-error": "#690005",
+                    "surface-container": "#1e1e32",
+                    "tertiary": "#bbc5eb",
+                    "surface-variant": "#333348",
+                    "secondary-fixed": "#d5e3ff",
+                    "secondary-fixed-dim": "#a9c8fc",
+                    "on-secondary-container": "#9bbaee",
+                    "on-tertiary": "#252f4d",
+                    "on-primary-container": "#5b0017",
+                    "on-primary-fixed-variant": "#91002b",
+                    "surface-container-lowest": "#0c0c1f",
+                    "inverse-primary": "#b71d3f",
+                    "tertiary-fixed-dim": "#bbc5eb",
+                    "primary": "#ffb2b7",
+                    "outline-variant": "#5a4042",
+                    "on-primary-fixed": "#40000e",
+                    "surface-bright": "#37374d",
+                    "on-secondary-fixed-variant": "#274774",
+                    "inverse-surface": "#e2e0fc",
+                    "on-tertiary-fixed": "#0f1a37",
+                    "surface-container-highest": "#333348",
+                    "on-primary": "#67001c",
+                    "on-secondary": "#09305c",
+                    "secondary": "#a9c8fc",
+                    "on-tertiary-container": "#1e2946",
+                    "on-secondary-fixed": "#001b3c",
+                    "on-background": "#e2e0fc",
+                    "background": "#111125",
+                    "error-container": "#93000a",
+                    "on-surface": "#e2e0fc",
+                    "surface-container-low": "#1a1a2e",
+                    "surface": "#111125",
+                    "tertiary-container": "#8590b3",
+                    "tertiary-fixed": "#dae1ff",
+                    "surface-dim": "#111125",
+                    "secondary-container": "#294a77",
+                    "outline": "#a9898a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "unit": "4px",
+                    "xl": "32px",
+                    "md": "16px",
+                    "sm": "8px",
+                    "gutter": "12px",
+                    "container-margin": "16px",
+                    "lg": "24px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Archivo Narrow"],
+                    "body-lg": ["Archivo Narrow"],
+                    "headline-md": ["Anton"],
+                    "headline-lg": ["Anton"],
+                    "body-md": ["Archivo Narrow"],
+                    "label-lg": ["Archivo Narrow"],
+                    "display": ["Anton"],
+                    "title-lg": ["Archivo Narrow"],
+                    "headline-lg-mobile": ["Anton"]
+            },
+            "fontSize": {
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "26px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "36px", "letterSpacing": "0.03em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "22px", "fontWeight": "400"}],
+                    "label-lg": ["14px", {"lineHeight": "18px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display": ["48px", {"lineHeight": "48px", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                    "title-lg": ["20px", {"lineHeight": "24px", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "32px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #111125;
+            color: #e2e0fc;
+            -webkit-tap-highlight-color: transparent;
+            overflow: hidden;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #1a1a2e;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #252545;
+            border-radius: 10px;
+        }
+        .team-card.selected {
+            border-color: #fc536d;
+            background-color: rgba(252, 83, 109, 0.1);
+        }
+        .neon-glow {
+            box-shadow: 0 0 15px rgba(233, 69, 96, 0.3);
+        }
+        .stadium-mesh {
+            background-image: radial-gradient(#252545 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="flex items-center justify-center min-h-screen">
+<!-- Mobile Canvas (390x844) -->
+<main class="relative w-[390px] h-[844px] bg-background overflow-hidden flex flex-col stadium-mesh">
+<!-- Header Section -->
+<header class="pt-xl px-container-margin pb-md z-10">
+<div class="flex items-center justify-between mb-sm">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer active:scale-90 transition-transform">arrow_back</span>
+<div class="h-1 w-24 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full w-2/3 bg-primary-container"></div>
+</div>
+<div class="w-6"></div> <!-- Spacer -->
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tighter uppercase italic">
+                Pick Your Tribe
+            </h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">
+                Select your team to join the global football banter.
+            </p>
+</header>
+<!-- Search Bar -->
+<div class="px-container-margin mb-md z-10">
+<div class="relative group">
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-xl py-md pl-xl pr-md font-label-lg text-label-lg focus:ring-1 focus:ring-primary-container focus:border-primary-container outline-none transition-all placeholder:text-on-surface-variant/50" placeholder="Search clubs or countries..." type="text"/>
+<span class="material-symbols-outlined absolute left-md top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+</div>
+</div>
+<!-- Scrollable Grid -->
+<section class="flex-1 overflow-y-auto px-container-margin pb-xl custom-scrollbar z-10">
+<div class="grid grid-cols-2 gap-gutter">
+<!-- Arsenal -->
+<div class="team-card relative flex flex-col items-center justify-center p-md bg-surface-container-high border border-outline-variant rounded-xl cursor-pointer transition-all duration-200 active:scale-95 group" onclick="toggleSelect(this)">
+<div class="w-16 h-16 mb-sm flex items-center justify-center overflow-hidden rounded-full bg-surface-variant">
+<img class="w-full h-full object-cover" data-alt="A professional club crest of a famous London football team featuring a historic cannon emblem. The design is modern, sharp, and high-contrast, set against a deep navy background with red and white accents reflecting an electric matchday atmosphere. Cinematic stadium lighting highlights the intricate details of the badge." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8av6H_Jl3Bm8iic3lqDEEJlvVORPNLhTy-FYyjaww7TxH_Y1grqRHUApb_bT4SK9sVOc6rUce51F9OWi5ZYNZ44I1L-zDDxWy3TG2qdfqRZ7h497_4gewNzE2uHyYv9JTFatiaDPdF4zoaPhiiwkXMxymBZxybLhfBFsr_CdiPGghfRtAc-w-PLcpqvUjXQAmVZDXpPmrIIuUmFO-Ljp1r69CRD1L7em0O_Lc9QjqeghI4A7FgFhAZTfQJpW9m_T1YTfXIEBToCDE"/>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">Arsenal</span>
+<span class="text-xl mt-xs">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span>
+<div class="absolute top-2 right-2 opacity-0 group-[.selected]:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<!-- Real Madrid -->
+<div class="team-card relative flex flex-col items-center justify-center p-md bg-surface-container-high border border-outline-variant rounded-xl cursor-pointer transition-all duration-200 active:scale-95 group" onclick="toggleSelect(this)">
+<div class="w-16 h-16 mb-sm flex items-center justify-center overflow-hidden rounded-full bg-surface-variant">
+<img class="w-full h-full object-cover" data-alt="A prestigious royal football club crest from Madrid featuring a gold crown and diagonal purple sash on a white shield. The image is styled with a sleek neon blue and deep black aesthetic, capturing the luxury and intensity of European football nights under bright floodlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWeb2YnEBrVUPDbZ7EAye1OKq-Yaf5zvsBkr2pUQqiMHdpVYGeT4FzZstusAwUXLVSZp0Yx_DjCC6WR6Y3sFzSLdcJQuCXYbkqGI7W-KzOnWurWNHjA2XghHGLhENAZ_E9iEGckzSAlR1-0eLYpAYrNsto9MRrbNQF4Dm_Eep_iPFPkdZ7mm20jXLWoDJlTF-S0-r9iT9O3gmpcgJaKwJ1Uqj-QnPlvPs736iGj-yCfu-XCSlOWtIgTH9bnWqrjs2hZ6CBNitfJtVJ"/>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider text-center">Real Madrid</span>
+<span class="text-xl mt-xs">🇪🇸</span>
+<div class="absolute top-2 right-2 opacity-0 group-[.selected]:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<!-- Manchester United -->
+<div class="team-card relative flex flex-col items-center justify-center p-md bg-surface-container-high border border-outline-variant rounded-xl cursor-pointer transition-all duration-200 active:scale-95 group" onclick="toggleSelect(this)">
+<div class="w-16 h-16 mb-sm flex items-center justify-center overflow-hidden rounded-full bg-surface-variant">
+<img class="w-full h-full object-cover" data-alt="The iconic Red Devil emblem of a historic Manchester football club, presented as a glowing neon sign against a dark, foggy stadium backdrop. The colors are deep pitch red and midnight blue, with sharp geometric lines and a gritty urban sports texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwHEO-vSNFnw7On5IX5huGRuv4FuAObWd8LeLdiMje0pWyTvXMCR4HS0n10t8QHQSvTawrNrSKAZ7uNR2pYaMrBIQpk4UMu_c7z22OgS6Xz2wNgmvkZ43ETPPC9Nmn0W2Bc_q1u-sH8Lj5Nn9TtbBtQ3_zpYf0lxpkct_B28vURK6IYeHgzimK4vskLYbja8BDL4LaVBixgxngJSeB2thXcNl2p9enUzNek_Wy00mBrwFcRm1tu8DCO5gX2ByXwA9uMlzIEzlF5dhR"/>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider text-center">Man United</span>
+<span class="text-xl mt-xs">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span>
+<div class="absolute top-2 right-2 opacity-0 group-[.selected]:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<!-- Barcelona -->
+<div class="team-card relative flex flex-col items-center justify-center p-md bg-surface-container-high border border-outline-variant rounded-xl cursor-pointer transition-all duration-200 active:scale-95 group" onclick="toggleSelect(this)">
+<div class="w-16 h-16 mb-sm flex items-center justify-center overflow-hidden rounded-full bg-surface-variant">
+<img class="w-full h-full object-cover" data-alt="A stylized football badge for a Catalan club with red and blue vertical stripes and a Saint George's cross. The design uses high-contrast tonal layering and a neon glow effect on the edges, set in a nocturnal, high-tech sports broadcast environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQAeqbOz1EXVbhCNi5TGEZuyyb7b2xlIcxn12p5ubFvm-Sx1c_B0lkkyEsWIIzjIthIRn_SKDykdF-qBofhUCVOZsB0mIgOi8UcAudkV3rznoNvtjhMk-4dzuYc2lLVCEcRa9C8dE7gtyZJqT3i8GHxzEdXHwyfdgMBu4Cy9bvG1pqajjMt-4f1kOp9nja0lYhCcYkoAZBeDXdAJDSwS_uq7d0JhJXnep7hLgeEDOpd8jO8jrecKrgNmujyOOpe4HTu99lu12APPTd"/>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider text-center">Barcelona</span>
+<span class="text-xl mt-xs">🇪🇸</span>
+<div class="absolute top-2 right-2 opacity-0 group-[.selected]:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<!-- Nigeria (Super Eagles) -->
+<div class="team-card relative flex flex-col items-center justify-center p-md bg-surface-container-high border border-outline-variant rounded-xl cursor-pointer transition-all duration-200 active:scale-95 group" onclick="toggleSelect(this)">
+<div class="w-16 h-16 mb-sm flex items-center justify-center overflow-hidden rounded-full bg-surface-variant">
+<img class="w-full h-full object-cover" data-alt="A vibrant green and white eagle emblem representing the Nigerian national football team. The artwork is hyper-detailed with metallic textures, set against a dark background illuminated by emerald green stadium flares and high-contrast white lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHwWRH_wvnG9peR4NgIBTXvgWOsbU9Fl4dgTxH-b2p6gEsjr3HL2OLrMzp8VoJi5km5wn7BDQU7WIa0IZVR7fQkyXTepxHQM1iO5crMwA89XmT3-TiC-_LY00Xvn2OaNoJUW_yee14xG7z2gqTpHqHIKVlXdVrnMo-1MKhzdbHs2U4KlGpC19Rck73OoCS04dmdRzJ2fRtvyavd_SOndO59UBTotTZPQTyDhOtY2OQJlvH7Ib_Iro3vzI7v3fTpCcP6hlY0tO0dyaF"/>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider text-center">Nigeria</span>
+<span class="text-xl mt-xs">🇳🇬</span>
+<div class="absolute top-2 right-2 opacity-0 group-[.selected]:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<!-- Liverpool -->
+<div class="team-card relative flex flex-col items-center justify-center p-md bg-surface-container-high border border-outline-variant rounded-xl cursor-pointer transition-all duration-200 active:scale-95 group" onclick="toggleSelect(this)">
+<div class="w-16 h-16 mb-sm flex items-center justify-center overflow-hidden rounded-full bg-surface-variant">
+<img class="w-full h-full object-cover" data-alt="The Liver Bird crest of a legendary English football club, depicted in a minimalist bold red style with glowing cyan outlines. The composition is aggressive and high-energy, reminiscent of a high-speed sports ticker or digital broadcast overlay." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfWN8nmAKS4eNqqeYbHEFXuiZC6L1-BemcFLkkYaVs63lDsRbxiF5MllinuWLNqSzeTNPUMrtaQaHTP95z0WUkjkejP9k6smG7jXevse7MfOkWVjjA3GTeDSttT2uUlAw28TtHXWgYCiBKjYyFas1tqNPJi5i-ZY28pDBUaClVJfzyLxDz7Uzb7U3leQCrwHyjUrbfP5ql6wWcrkZXXFrsbCpf6AjBmUumeqBRez-R1BSMSMn2MFTJiNFUQF_BMr19U1LvdTWWLPjd"/>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider text-center">Liverpool</span>
+<span class="text-xl mt-xs">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span>
+<div class="absolute top-2 right-2 opacity-0 group-[.selected]:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<!-- Ghana (Black Stars) -->
+<div class="team-card relative flex flex-col items-center justify-center p-md bg-surface-container-high border border-outline-variant rounded-xl cursor-pointer transition-all duration-200 active:scale-95 group" onclick="toggleSelect(this)">
+<div class="w-16 h-16 mb-sm flex items-center justify-center overflow-hidden rounded-full bg-surface-variant">
+<img class="w-full h-full object-cover" data-alt="A powerful black star logo representing the Ghana national football team, set on a gold and red background. The image has a textured, cinematic feel with dramatic side lighting and a deep nocturnal color palette that emphasizes fierce athletic competition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAWf5UPrTUiBYFGly8LhVOcItMy8wbZHtpBTdsQf_M9Vk7UKSeDBOKfSMbcbMtXXzz2H9UbuWITOxwzTcpIk8OZ95rlt7x5hx3nTTVy5A3xMDHVkb8HPuOyKLh8UatOTxJbWfv7aDd62XZ2QhNqP6pSHgj0DaOQXsLd-7T8O5_YYyub_cQYddSHagim3SYMyUG636BsersfR1Rgi1uOWZp15Zj5IlbdNdXyEbQz0qZfQM2PAmrRA17gGoxEC9nP_mgme6DXL--l8Hj"/>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider text-center">Ghana</span>
+<span class="text-xl mt-xs">🇬🇭</span>
+<div class="absolute top-2 right-2 opacity-0 group-[.selected]:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<!-- Chelsea -->
+<div class="team-card relative flex flex-col items-center justify-center p-md bg-surface-container-high border border-outline-variant rounded-xl cursor-pointer transition-all duration-200 active:scale-95 group" onclick="toggleSelect(this)">
+<div class="w-16 h-16 mb-sm flex items-center justify-center overflow-hidden rounded-full bg-surface-variant">
+<img class="w-full h-full object-cover" data-alt="The lion rampant crest of a West London football club, stylized in electric blue and white. The badge is set within a metallic circular frame against a dark, high-contrast background that mimics the intensity of a stadium tunnel before a big match." src="https://lh3.googleusercontent.com/aida-public/AB6AXuABWZuD7Hqcy3_DlX3LQdlywazs2i6eVBoB8_p0iOFjK1N2vVIWSC-OfmQ_Co1JStHdsXemBPUnsMK8LQLLtwpV5HevQdPkhhCKhLat3YCHGlO6mlBJOwqcamuf0jd9ZkS2HW3vJJfS0eQ97yKwggJipNDEt7KvQXEGdA1IRpBPTVPs091ryuC6ePrI5dtsg7tM0dAsNDyxtjO204-lEzJoKIZgacSha5IYbHE7u9Yb_jGwQ0qPeAzDUkPkl4MTZB2YH0X5YkfTeQev"/>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider text-center">Chelsea</span>
+<span class="text-xl mt-xs">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span>
+<div class="absolute top-2 right-2 opacity-0 group-[.selected]:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer Action -->
+<footer class="p-container-margin bg-background/80 backdrop-blur-lg border-t border-outline-variant z-20">
+<button class="w-full bg-surface-variant text-on-surface-variant font-headline-md text-headline-md py-md rounded-xl uppercase tracking-wider transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed" disabled="" id="cta-button">
+                Enter The Zone
+            </button>
+</footer></main>
+<script>
+        let selectedCount = 0;
+        const ctaButton = document.getElementById('cta-button');
+
+        function toggleSelect(element) {
+            element.classList.toggle('selected');
+            element.classList.toggle('neon-glow');
+            
+            if (element.classList.contains('selected')) {
+                selectedCount++;
+            } else {
+                selectedCount--;
+            }
+
+            if (selectedCount > 0) {
+                ctaButton.disabled = false;
+                ctaButton.classList.remove('bg-surface-variant', 'text-on-surface-variant');
+                ctaButton.classList.add('bg-primary-container', 'text-on-primary-container', 'shadow-lg');
+                ctaButton.textContent = `Join ${selectedCount} ${selectedCount === 1 ? 'Tribe' : 'Tribes'}`;
+            } else {
+                ctaButton.disabled = true;
+                ctaButton.classList.add('bg-surface-variant', 'text-on-surface-variant');
+                ctaButton.classList.remove('bg-primary-container', 'text-on-primary-container', 'shadow-lg');
+                ctaButton.textContent = "Enter The Zone";
+            }
+        }
+    </script>
+</body></html>

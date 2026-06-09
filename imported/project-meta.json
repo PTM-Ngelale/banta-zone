@@ -1,0 +1,198 @@
+{
+  "name": "projects/12964063840474611098",
+  "title": "BantaZone African Football App",
+  "visibility": "PRIVATE",
+  "createTime": "2026-05-31T02:41:12.778353Z",
+  "updateTime": "2026-05-31T02:47:05.293310Z",
+  "projectType": "TEXT_TO_UI_PRO",
+  "thumbnailScreenshot": {
+    "name": "projects/12964063840474611098/files/795b4b49bc4949b8a94ee242f9e29050",
+    "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uiFnMmVV24ZyOOdO6agHbuvOasO_RTuCzBFiPQlSYwLT4SR_TVpOltsqApao1JmpziKFcD1CaIQwfgyWdfZHv7IJ1Yc07uTEahPkZanWidt3NBpORjbCRac_ALZJRt7-Yi9kLn1CZlbVMFcIc6c3C9a6rsPQ2CFf1S4Pepxiso4VO-1-vVYoN6l7ESDQ9gUGNp_UB59-o_DI2FuJGauKFjJr6ixz53ABqOEv-LjFZpIi3HQmsMyBNMNrKNU"
+  },
+  "origin": "STITCH",
+  "deviceType": "MOBILE",
+  "designTheme": {
+    "colorMode": "DARK",
+    "font": "ANTON",
+    "roundness": "ROUND_FOUR",
+    "customColor": "#e94560",
+    "headlineFont": "ANTON",
+    "bodyFont": "ARCHIVO_NARROW",
+    "labelFont": "ARCHIVO_NARROW",
+    "namedColors": {
+      "background": "#111125",
+      "error": "#ffb4ab",
+      "error_container": "#93000a",
+      "inverse_on_surface": "#2f2e43",
+      "inverse_primary": "#b71d3f",
+      "inverse_surface": "#e2e0fc",
+      "on_background": "#e2e0fc",
+      "on_error": "#690005",
+      "on_error_container": "#ffdad6",
+      "on_primary": "#67001c",
+      "on_primary_container": "#5b0017",
+      "on_primary_fixed": "#40000e",
+      "on_primary_fixed_variant": "#91002b",
+      "on_secondary": "#09305c",
+      "on_secondary_container": "#9bbaee",
+      "on_secondary_fixed": "#001b3c",
+      "on_secondary_fixed_variant": "#274774",
+      "on_surface": "#e2e0fc",
+      "on_surface_variant": "#e2bebf",
+      "on_tertiary": "#252f4d",
+      "on_tertiary_container": "#1e2946",
+      "on_tertiary_fixed": "#0f1a37",
+      "on_tertiary_fixed_variant": "#3b4665",
+      "outline": "#a9898a",
+      "outline_variant": "#5a4042",
+      "primary": "#ffb2b7",
+      "primary_container": "#fc536d",
+      "primary_fixed": "#ffdadb",
+      "primary_fixed_dim": "#ffb2b7",
+      "secondary": "#a9c8fc",
+      "secondary_container": "#294a77",
+      "secondary_fixed": "#d5e3ff",
+      "secondary_fixed_dim": "#a9c8fc",
+      "surface": "#111125",
+      "surface_bright": "#37374d",
+      "surface_container": "#1e1e32",
+      "surface_container_high": "#28283d",
+      "surface_container_highest": "#333348",
+      "surface_container_low": "#1a1a2e",
+      "surface_container_lowest": "#0c0c1f",
+      "surface_dim": "#111125",
+      "surface_tint": "#ffb2b7",
+      "surface_variant": "#333348",
+      "tertiary": "#bbc5eb",
+      "tertiary_container": "#8590b3",
+      "tertiary_fixed": "#dae1ff",
+      "tertiary_fixed_dim": "#bbc5eb"
+    },
+    "designMd": "---\nname: BantaZone High-Octane\ncolors:\n  surface: '#111125'\n  surface-dim: '#111125'\n  surface-bright: '#37374d'\n  surface-container-lowest: '#0c0c1f'\n  surface-container-low: '#1a1a2e'\n  surface-container: '#1e1e32'\n  surface-container-high: '#28283d'\n  surface-container-highest: '#333348'\n  on-surface: '#e2e0fc'\n  on-surface-variant: '#e2bebf'\n  inverse-surface: '#e2e0fc'\n  inverse-on-surface: '#2f2e43'\n  outline: '#a9898a'\n  outline-variant: '#5a4042'\n  surface-tint: '#ffb2b7'\n  primary: '#ffb2b7'\n  on-primary: '#67001c'\n  primary-container: '#fc536d'\n  on-primary-container: '#5b0017'\n  inverse-primary: '#b71d3f'\n  secondary: '#a9c8fc'\n  on-secondary: '#09305c'\n  secondary-container: '#294a77'\n  on-secondary-container: '#9bbaee'\n  tertiary: '#bbc5eb'\n  on-tertiary: '#252f4d'\n  tertiary-container: '#8590b3'\n  on-tertiary-container: '#1e2946'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#ffdadb'\n  primary-fixed-dim: '#ffb2b7'\n  on-primary-fixed: '#40000e'\n  on-primary-fixed-variant: '#91002b'\n  secondary-fixed: '#d5e3ff'\n  secondary-fixed-dim: '#a9c8fc'\n  on-secondary-fixed: '#001b3c'\n  on-secondary-fixed-variant: '#274774'\n  tertiary-fixed: '#dae1ff'\n  tertiary-fixed-dim: '#bbc5eb'\n  on-tertiary-fixed: '#0f1a37'\n  on-tertiary-fixed-variant: '#3b4665'\n  background: '#111125'\n  on-background: '#e2e0fc'\n  surface-variant: '#333348'\ntypography:\n  display:\n    fontFamily: Anton\n    fontSize: 48px\n    fontWeight: '400'\n    lineHeight: 48px\n    letterSpacing: 0.02em\n  headline-lg:\n    fontFamily: Anton\n    fontSize: 32px\n    fontWeight: '400'\n    lineHeight: 36px\n    letterSpacing: 0.03em\n  headline-lg-mobile:\n    fontFamily: Anton\n    fontSize: 28px\n    fontWeight: '400'\n    lineHeight: 32px\n  headline-md:\n    fontFamily: Anton\n    fontSize: 24px\n    fontWeight: '400'\n    lineHeight: 28px\n  title-lg:\n    fontFamily: Archivo Narrow\n    fontSize: 20px\n    fontWeight: '700'\n    lineHeight: 24px\n  body-lg:\n    fontFamily: Archivo Narrow\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: 26px\n  body-md:\n    fontFamily: Archivo Narrow\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 22px\n  label-lg:\n    fontFamily: Archivo Narrow\n    fontSize: 14px\n    fontWeight: '600'\n    lineHeight: 18px\n    letterSpacing: 0.05em\n  label-sm:\n    fontFamily: Archivo Narrow\n    fontSize: 12px\n    fontWeight: '500'\n    lineHeight: 16px\nrounded:\n  sm: 0.125rem\n  DEFAULT: 0.25rem\n  md: 0.375rem\n  lg: 0.5rem\n  xl: 0.75rem\n  full: 9999px\nspacing:\n  unit: 4px\n  xs: 4px\n  sm: 8px\n  md: 16px\n  lg: 24px\n  xl: 32px\n  container-margin: 16px\n  gutter: 12px\n---\n\n## Brand & Style\n\nThe design system is engineered to capture the electric atmosphere of African football stadiums—loud, unapologetic, and fiercely competitive. The target audience consists of young, tech-savvy football fanatics who thrive on real-time engagement and high-stakes banter.\n\nThe visual style is **High-Contrast / Bold**. It leverages deep, nocturnal backgrounds to make vibrant accent colors \"pop\" with neon-like intensity. The aesthetic prioritizes speed and impact, using aggressive typography and sharp visual hierarchies to mimic the adrenaline of a last-minute goal. The UI should feel immersive, like a broadcast sports ticker, but with the tactile responsiveness of a modern social platform.\n\n## Colors\n\nThe palette is built on a foundation of \"Stadium Shadows\"—a series of deep navies that provide more depth than pure black. \n\n- **Primary (#E94560):** \"Pitch Red.\" Used for high-action triggers, live indicators, and critical branding moments. It represents the passion and heat of the banter.\n- **Secondary (#0F3460):** \"Electric Blue.\" Used for interactive elements that are secondary to the main action, such as active tab states or secondary buttons.\n- **Tertiary (#16213E):** \"Locker Room.\" Used for card backgrounds and elevated surface areas to create subtle separation from the base.\n- **Neutral (#1A1A2E):** \"Midnight Pitch.\" The primary background color for the entire application.\n\n**Functional Colors:**\n- **Success:** #00D1FF (Electric Cyan) - reflects the energy of a win.\n- **Surface:** #252545 - for input fields and subtle borders.\n\n## Typography\n\nThe typography system uses a \"Power-Forward\" approach. **Anton** is the voice of the app—condensed, heavy, and impactful. It is used exclusively for headlines and scorelines to command attention. \n\n**Archivo Narrow** handles the heavy lifting for banter threads, news feeds, and data. Its condensed nature allows for high information density, essential for fast-moving chat environments and league tables.\n\n- **Headlines:** Always uppercase or tight-tracked to maintain a \"breaking news\" urgency.\n- **Body:** High legibility against dark backgrounds; use medium weights (500-600) for usernames to ensure they stand out in threads.\n\n## Layout & Spacing\n\nThis design system utilizes a **Fluid Grid** optimized for mobile-first consumption (390px base). The rhythm is based on a **4px baseline shift** to maintain tight, energetic proportions.\n\n- **Margins:** A standard 16px lateral margin ensures content doesn't bleed into the edges of modern bezel-less displays.\n- **Stacking:** Use tight vertical spacing (8px) between related chat bubbles, but larger gaps (24px) between distinct sections like \"Live Matches\" and \"Trending Banter.\"\n- **Safe Areas:** Adhere strictly to the iOS/Android home indicator and notch safe zones, utilizing the primary background color to bleed into these areas for an immersive feel.\n\n## Elevation & Depth\n\nIn this dark-mode-first system, depth is achieved through **Tonal Layering** and **High-Contrast Outlines** rather than traditional shadows.\n\n1.  **Base:** The Neutral color (#1A1A2E).\n2.  **Surface:** Cards and containers use Tertiary (#16213E) with a 1px solid stroke of #252545 to define edges without adding \"mushy\" shadows.\n3.  **Active:** Interactive elements use the Primary (#E94560) or Secondary (#0F3460) colors.\n4.  **Floating Elements:** For FABs or modal overlays, use a subtle \"Outer Glow\" in the Primary color (low opacity) instead of a black shadow to simulate a neon stadium light effect.\n\n## Shapes\n\nThe shape language is **Soft (0.25rem)**. While the brand is aggressive, slightly rounded corners ensure the UI feels like a modern digital product and not a legacy terminal.\n\n- **Buttons & Inputs:** Use the base 4px (0.25rem) radius for a \"chiselled\" look.\n- **Chat Bubbles:** Use 12px (0.75rem) on three corners, with the corner pointing to the user remaining sharp (0px) to indicate directionality.\n- **Match Cards:** Use 8px (0.5rem) to differentiate structural containers from interactive components.\n\n## Components\n\n**Buttons:**\n- **Primary:** High-impact Pitch Red (#E94560) with white text. Use uppercase Anton for the label. High-energy state: add a subtle horizontal gradient to a slightly darker red.\n- **Secondary:** Transparent background with an Electric Blue (#0F3460) 2px border.\n\n**Cards:**\n- Match cards should have a \"Glass-Dark\" feel: Tertiary background, 1px Surface stroke, and high-contrast typography for scores. Use the Success color (#00D1FF) for \"Live\" indicators.\n\n**Chat Bubbles:**\n- **User:** Secondary Color (#0F3460) with white text, aligned right.\n- **Others:** Tertiary Color (#16213E) with a Surface stroke, aligned left.\n- **Banter \"Fire\" Level:** Small badges on bubbles indicating how many \"laughs\" or \"roasts\" a message has received, using the Primary color.\n\n**Input Fields:**\n- Full-width, #252545 background, minimal 4px rounding. The \"Send\" button should be a square icon button using the Primary color for maximum visibility.\n\n**Score Ticker:**\n- A fixed-position element at the top or bottom using a high-density version of the display typography. Background should be slightly translucent with a backdrop-blur of 10px.",
+    "colorVariant": "FIDELITY",
+    "overridePrimaryColor": "#e94560",
+    "overrideSecondaryColor": "#0f3460",
+    "overrideTertiaryColor": "#16213e",
+    "overrideNeutralColor": "#1a1a2e",
+    "spacingScale": 2,
+    "typography": {
+      "body-lg": {
+        "fontFamily": "Archivo Narrow",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "26px"
+      },
+      "body-md": {
+        "fontFamily": "Archivo Narrow",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "22px"
+      },
+      "display": {
+        "fontFamily": "Anton",
+        "fontSize": "48px",
+        "fontWeight": "400",
+        "lineHeight": "48px",
+        "letterSpacing": "0.02em"
+      },
+      "headline-lg": {
+        "fontFamily": "Anton",
+        "fontSize": "32px",
+        "fontWeight": "400",
+        "lineHeight": "36px",
+        "letterSpacing": "0.03em"
+      },
+      "headline-lg-mobile": {
+        "fontFamily": "Anton",
+        "fontSize": "28px",
+        "fontWeight": "400",
+        "lineHeight": "32px"
+      },
+      "headline-md": {
+        "fontFamily": "Anton",
+        "fontSize": "24px",
+        "fontWeight": "400",
+        "lineHeight": "28px"
+      },
+      "label-lg": {
+        "fontFamily": "Archivo Narrow",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "18px",
+        "letterSpacing": "0.05em"
+      },
+      "label-sm": {
+        "fontFamily": "Archivo Narrow",
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "lineHeight": "16px"
+      },
+      "title-lg": {
+        "fontFamily": "Archivo Narrow",
+        "fontSize": "20px",
+        "fontWeight": "700",
+        "lineHeight": "24px"
+      }
+    },
+    "spacing": {
+      "container-margin": "16px",
+      "gutter": "12px",
+      "lg": "24px",
+      "md": "16px",
+      "sm": "8px",
+      "unit": "4px",
+      "xl": "32px",
+      "xs": "4px"
+    },
+    "headlineFontFamily": "Anton",
+    "bodyFontFamily": "Archivo Narrow",
+    "labelFontFamily": "Archivo Narrow"
+  },
+  "screenInstances": [
+    {
+      "id": "0e2cfb4ca29b4799bd78a57ad4efe129",
+      "sourceScreen": "projects/12964063840474611098/screens/0e2cfb4ca29b4799bd78a57ad4efe129",
+      "x": 2840,
+      "width": 390,
+      "height": 1002
+    },
+    {
+      "id": "30886a16d5e1434aab4022de7fd781fe",
+      "sourceScreen": "projects/12964063840474611098/screens/30886a16d5e1434aab4022de7fd781fe",
+      "x": 1932,
+      "width": 390,
+      "height": 1198
+    },
+    {
+      "id": "3c53a471c968415d89f95f2e5ba72bcc",
+      "sourceScreen": "projects/12964063840474611098/screens/3c53a471c968415d89f95f2e5ba72bcc",
+      "x": 1024,
+      "width": 390,
+      "height": 884
+    },
+    {
+      "id": "56956d1ef40f447fae61be6934662fe7",
+      "sourceScreen": "projects/12964063840474611098/screens/56956d1ef40f447fae61be6934662fe7",
+      "x": 1478,
+      "width": 390,
+      "height": 908
+    },
+    {
+      "id": "a84ef2674d424af8ac1b1dca669aef06",
+      "sourceScreen": "projects/12964063840474611098/screens/a84ef2674d424af8ac1b1dca669aef06",
+      "x": 2386,
+      "width": 390,
+      "height": 884
+    },
+    {
+      "id": "assets-fecd44faa8ba4487b9a277540f756a4d-1780195298022",
+      "width": 960,
+      "height": 540,
+      "sourceAsset": "assets/fecd44faa8ba4487b9a277540f756a4d",
+      "type": "DESIGN_SYSTEM_INSTANCE"
+    }
+  ],
+  "metadata": {
+    "userRole": "OWNER"
+  }
+}

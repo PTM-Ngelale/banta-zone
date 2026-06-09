@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Archivo+Narrow:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #111125;
+            -webkit-tap-highlight-color: transparent;
+            overflow-x: hidden;
+        }
+        /* Custom scrollbar for horizontal tabs */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .glass-dark {
+            background: rgba(22, 33, 62, 0.8);
+            backdrop-filter: blur(8px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#28283d",
+                        "inverse-on-surface": "#2f2e43",
+                        "on-tertiary-fixed-variant": "#3b4665",
+                        "primary-container": "#fc536d",
+                        "on-surface-variant": "#e2bebf",
+                        "primary-fixed-dim": "#ffb2b7",
+                        "on-error-container": "#ffdad6",
+                        "error": "#ffb4ab",
+                        "primary-fixed": "#ffdadb",
+                        "surface-tint": "#ffb2b7",
+                        "on-error": "#690005",
+                        "surface-container": "#1e1e32",
+                        "tertiary": "#bbc5eb",
+                        "surface-variant": "#333348",
+                        "secondary-fixed": "#d5e3ff",
+                        "secondary-fixed-dim": "#a9c8fc",
+                        "on-secondary-container": "#9bbaee",
+                        "on-tertiary": "#252f4d",
+                        "on-primary-container": "#5b0017",
+                        "on-primary-fixed-variant": "#91002b",
+                        "surface-container-lowest": "#0c0c1f",
+                        "inverse-primary": "#b71d3f",
+                        "tertiary-fixed-dim": "#bbc5eb",
+                        "primary": "#ffb2b7",
+                        "outline-variant": "#5a4042",
+                        "on-primary-fixed": "#40000e",
+                        "surface-bright": "#37374d",
+                        "on-secondary-fixed-variant": "#274774",
+                        "inverse-surface": "#e2e0fc",
+                        "on-tertiary-fixed": "#0f1a37",
+                        "surface-container-highest": "#333348",
+                        "on-primary": "#67001c",
+                        "on-secondary": "#09305c",
+                        "secondary": "#a9c8fc",
+                        "on-tertiary-container": "#1e2946",
+                        "on-secondary-fixed": "#001b3c",
+                        "on-background": "#e2e0fc",
+                        "background": "#111125",
+                        "error-container": "#93000a",
+                        "on-surface": "#e2e0fc",
+                        "surface-container-low": "#1a1a2e",
+                        "surface": "#111125",
+                        "tertiary-container": "#8590b3",
+                        "tertiary-fixed": "#dae1ff",
+                        "surface-dim": "#111125",
+                        "secondary-container": "#294a77",
+                        "outline": "#a9898a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit": "4px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "gutter": "12px",
+                        "container-margin": "16px",
+                        "lg": "24px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Archivo Narrow"],
+                        "body-lg": ["Archivo Narrow"],
+                        "headline-md": ["Anton"],
+                        "headline-lg": ["Anton"],
+                        "body-md": ["Archivo Narrow"],
+                        "label-lg": ["Archivo Narrow"],
+                        "display": ["Anton"],
+                        "title-lg": ["Archivo Narrow"],
+                        "headline-lg-mobile": ["Anton"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "26px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "36px", "letterSpacing": "0.03em", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "22px", "fontWeight": "400"}],
+                        "label-lg": ["14px", {"lineHeight": "18px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "display": ["48px", {"lineHeight": "48px", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                        "title-lg": ["20px", {"lineHeight": "24px", "fontWeight": "700"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "32px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md antialiased overflow-y-auto pb-24">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 flex items-center justify-between px-md h-16 bg-background/80 backdrop-blur-md border-b border-surface-variant">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full overflow-hidden border border-outline">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="A professional close-up portrait of a young African football fan with a trendy haircut and a confident expression. The lighting is cinematic with deep blue and sharp red rim lights, matching the high-contrast nocturnal stadium aesthetic. The background is softly blurred with hints of stadium floodlights and digital screen pixels." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWJZ95naJO0afpNW0O2MYYb-q19WfNu1Ult1N6lpuLMLcGBT8-XU6YzqqzRC-ZfKwjdMExkSdlhjkfrSfnT25ZyYJBy0xaBdv4ZrW8Of5BOA_qrv9xjquW6s_qJGGBJ63addyMjdyZXvjGWWPyFUiOQEYjgmcBpLirPAekC5MZG5d_MeA3QP7LQRT_HBq7w4_G585iPU1rDenvpZuvPe4eXJOSwPO6rY2aZS4vlvL86kG22EqQCOhYDjAclGTzj_BHhhpGzRVotLyF"/>
+</div>
+<h1 class="font-display text-headline-md text-primary-container tracking-tighter italic uppercase">BANTAZONE</h1>
+</div>
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary cursor-pointer active:scale-95 transition-transform" data-icon="local_fire_department">local_fire_department</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer active:scale-95 transition-transform" data-icon="search">search</span>
+</div>
+</header>
+<!-- Content Area -->
+<main class="mt-16 px-container-margin pt-md">
+<!-- Live Ticker / High Energy Alert -->
+<div class="w-full bg-primary-container/10 border border-primary-container/30 rounded-xl px-md py-sm mb-lg flex items-center justify-between animate-pulse">
+<div class="flex items-center gap-sm">
+<span class="w-2 h-2 rounded-full bg-[#E94560]"></span>
+<span class="font-label-lg text-primary-container uppercase tracking-widest">Live Now</span>
+</div>
+<span class="font-label-sm text-primary-container">Nigeria vs Ivory Coast • 3.4k Bantering</span>
+</div>
+<!-- Competition Filters -->
+<section class="mb-lg">
+<div class="flex gap-sm overflow-x-auto hide-scrollbar pb-xs">
+<button class="flex-none px-lg py-sm rounded-full bg-primary-container text-on-primary-container font-headline-md text-sm border-2 border-primary-container shadow-[0_0_15px_rgba(252,83,109,0.3)]">
+                    WORLD CUP
+                </button>
+<button class="flex-none px-lg py-sm rounded-full bg-surface-container text-on-surface-variant font-headline-md text-sm border-2 border-outline-variant hover:border-primary transition-all">
+                    EPL
+                </button>
+<button class="flex-none px-lg py-sm rounded-full bg-surface-container text-on-surface-variant font-headline-md text-sm border-2 border-outline-variant hover:border-primary transition-all">
+                    UCL
+                </button>
+<button class="flex-none px-lg py-sm rounded-full bg-surface-container text-on-surface-variant font-headline-md text-sm border-2 border-outline-variant hover:border-primary transition-all">
+                    AFCON
+                </button>
+</div>
+</section>
+<!-- Fixture List -->
+<section class="flex flex-col gap-md">
+<!-- Fixture Card 1 -->
+<div class="relative group">
+<div class="bg-surface-container border border-outline-variant rounded-xl p-md transition-all active:scale-[0.98] hover:border-primary-container/50">
+<div class="flex items-center justify-between mb-md">
+<span class="font-label-sm text-on-surface-variant uppercase tracking-widest">Today • 20:00</span>
+<span class="material-symbols-outlined text-primary-container text-lg" data-icon="star">star</span>
+</div>
+<div class="flex items-center justify-between gap-md mb-lg">
+<div class="flex flex-col items-center flex-1">
+<div class="w-16 h-16 mb-sm p-xs bg-surface-container-high rounded-full border border-outline-variant flex items-center justify-center">
+<img alt="Team A" class="w-12 h-12 object-contain" data-alt="A vibrant, stylized football club badge for a team called The Lions. The badge features a fierce lion head in gold and black, set against a circular shield. High-contrast digital illustration style with sharp edges and a slight metallic sheen to match a premium sports broadcast UI." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxgQKeHDZJ5p0spA3VPnLKzV5ZWCa-wL-t-B7FxoZJnLsCaxrU6wU4gFXm-VE73D7wGK3hSFkn0gD9PxYZXmoRlkpK_tatbEgDwg0NtDYG5q8YrbhfNDCSYBg_DiCkfyWyrLHe0QksnVWs8fnJZCJ1KM9e-0J29dOqtKvCjujgROxdANbQplbVXIs31RNtPNkzgy9HIYs8QJN2l0Myb4MXHmblqcyIyJFQdG2vWUQBoRg9dSstB_EVC0SjMCHA9Xw_qL3GTYZL-sPt"/>
+</div>
+<span class="font-headline-md text-center text-sm uppercase tracking-tighter">Senegal</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="font-display text-headline-lg text-primary tracking-widest">VS</span>
+<div class="px-sm py-xs bg-surface-container-highest rounded text-[10px] font-bold text-on-surface uppercase mt-xs">Group A</div>
+</div>
+<div class="flex flex-col items-center flex-1">
+<div class="w-16 h-16 mb-sm p-xs bg-surface-container-high rounded-full border border-outline-variant flex items-center justify-center">
+<img alt="Team B" class="w-12 h-12 object-contain" data-alt="A modern football club crest for a team called The Eagles. The logo features a majestic eagle with spread wings in white and navy blue, centered within a sharp geometric shield. The design is clean, bold, and high-contrast, fitting for a professional sports mobile application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAkryo--drFD2A9bTkXlpD2k2nS8OHQ9sdkOmt8SbKUECMedcXluW80QJ7x73O48hlqQfeoBSZ-N-UTSqLkyziPkacCF28GptUzy0k_Zq6ODhFx78rroIfXhr3FhlSdEL0kjm07JyMfvDslb29Bsm8obgtcwiJOVI4Y15ptG55jCYjLve-CFZO41TSdrAxcFYPIf209R4j5bekU85uhGhZStUZ9FJN0UbruYkwQi1q7_AiK6SJ9XZ1QkoMmPpKot0zA4zjaeANb6_k"/>
+</div>
+<span class="font-headline-md text-center text-sm uppercase tracking-tighter">Egypt</span>
+</div>
+</div>
+<button class="w-full bg-[#E94560] hover:bg-[#c83a52] text-white font-headline-md py-md rounded-lg flex items-center justify-center gap-sm transition-transform active:scale-95 shadow-[0_4px_20px_rgba(233,69,96,0.4)]">
+<span class="material-symbols-outlined" data-icon="forum">forum</span>
+                        JOIN BANTER
+                    </button>
+</div>
+</div>
+<!-- Fixture Card 2 -->
+<div class="bg-surface-container border border-outline-variant rounded-xl p-md transition-all active:scale-[0.98] opacity-90">
+<div class="flex items-center justify-between mb-md">
+<span class="font-label-sm text-on-surface-variant uppercase tracking-widest">Tomorrow • 18:30</span>
+<span class="material-symbols-outlined text-outline-variant text-lg" data-icon="star">star</span>
+</div>
+<div class="flex items-center justify-between gap-md mb-lg">
+<div class="flex flex-col items-center flex-1">
+<div class="w-16 h-16 mb-sm p-xs bg-surface-container-high rounded-full border border-outline-variant flex items-center justify-center">
+<img alt="Team C" class="w-12 h-12 object-contain" data-alt="A minimalist football crest for a team called The Stars. The logo features three interlocking stars in neon cyan and deep navy, set inside a sleek diamond-shaped border. The lighting mimics a futuristic neon aesthetic with clean lines and high-contrast shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAE-Tjo804KzqxqUwEAnSegTqBmZytpgT5n8fZuUL0JaAkl7d2YR1YsWvvWwoZN4ZATdP3lhnn_JOBJ-pRSh55BSiK3Xhc17tSBuHqLpD3jOUiGlAsl2L94_SPeIcIAaVlOYP3EIPLhtxpbywoZoTs3M6PupWFQaAxgkEdnc2fLPW0Yx0Z2Q6xwlIQCtONqE8p5-i6_QvPKs-0pamhapVL7sNhzchF2GwLGaBvhmfwE7VvO6w0RmYgyimEJNQBOttuxrsAZRx-pwxE0"/>
+</div>
+<span class="font-headline-md text-center text-sm uppercase tracking-tighter">Ghana</span>
+</div>
+<div class="flex items-center gap-sm">
+<span class="font-display text-headline-md text-on-surface-variant">VS</span>
+</div>
+<div class="flex flex-col items-center flex-1">
+<div class="w-16 h-16 mb-sm p-xs bg-surface-container-high rounded-full border border-outline-variant flex items-center justify-center">
+<img alt="Team D" class="w-12 h-12 object-contain" data-alt="A bold sports logo featuring a charging bull silhouette in vibrant orange and dark grey. The emblem is circular with a thick border, representing a team called The Bulls. The style is aggressive and modern, utilizing a high-contrast dark-mode color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtUd1p6ujBJzl3X_hXC1qcV8iYQY69uqi6TyVA4FUOwU7gPHP2u85uLfoE0AjebwMlgDohXSx9Z1B9uTDnGLwAD-NB4zVS2JQ0dD7-naigwOS7c_9Q4BE6W0NMXiKGNkN0S0wkkOjvhNN9pnnz-hh-2hBVJGgg2M-V1PzI49wAitZqtmIxEzYLzuUKEGLqSF1cKZ-ytYo9ldYS_Vwz_ehxGYa8wmKod09KumdU9Cds7rPcNSxzQ8e8Eo3rw0mVFjjBZym11g0IwQwF"/>
+</div>
+<span class="font-headline-md text-center text-sm uppercase tracking-tighter">Morocco</span>
+</div>
+</div>
+<button class="w-full bg-[#E94560] hover:bg-[#c83a52] text-white font-headline-md py-md rounded-lg flex items-center justify-center gap-sm transition-transform active:scale-95 shadow-[0_4px_15px_rgba(233,69,96,0.2)]">
+<span class="material-symbols-outlined" data-icon="forum">forum</span>
+                    JOIN BANTER
+                </button>
+</div>
+<!-- Fixture Card 3 -->
+<div class="bg-surface-container border border-outline-variant rounded-xl p-md transition-all active:scale-[0.98] opacity-80 mb-20">
+<div class="flex items-center justify-between mb-md">
+<span class="font-label-sm text-on-surface-variant uppercase tracking-widest">Tomorrow • 21:00</span>
+<span class="material-symbols-outlined text-outline-variant text-lg" data-icon="star">star</span>
+</div>
+<div class="flex items-center justify-between gap-md mb-lg">
+<div class="flex flex-col items-center flex-1">
+<div class="w-16 h-16 mb-sm p-xs bg-surface-container-high rounded-full border border-outline-variant flex items-center justify-center">
+<div class="w-full h-full bg-[#16213E] rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-outline-variant" data-icon="sports_soccer">sports_soccer</span>
+</div>
+</div>
+<span class="font-headline-md text-center text-sm uppercase tracking-tighter">Cameroon</span>
+</div>
+<div class="flex items-center gap-sm">
+<span class="font-display text-headline-md text-on-surface-variant">VS</span>
+</div>
+<div class="flex flex-col items-center flex-1">
+<div class="w-16 h-16 mb-sm p-xs bg-surface-container-high rounded-full border border-outline-variant flex items-center justify-center">
+<div class="w-full h-full bg-[#16213E] rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-outline-variant" data-icon="sports_soccer">sports_soccer</span>
+</div>
+</div>
+<span class="font-headline-md text-center text-sm uppercase tracking-tighter">Algeria</span>
+</div>
+</div>
+<button class="w-full border-2 border-[#E94560] text-[#E94560] font-headline-md py-md rounded-lg flex items-center justify-center gap-sm transition-transform active:scale-95">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+                    NOTIFY ME
+                </button>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-container-margin pb-safe h-20 bg-surface-container border-t border-outline-variant shadow-[0_-4px_12px_rgba(233,69,96,0.1)] rounded-t-xl">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-sm py-xs transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="sports_soccer">sports_soccer</span>
+<span class="font-label-sm text-label-sm">Hub</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="forum">forum</span>
+<span class="font-label-sm text-label-sm">Banter</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span class="font-label-sm text-label-sm">Rooms</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</a>
+</nav>
+<!-- Interactive Layer: FAB for quick banter -->
+<div class="fixed bottom-24 right-container-margin z-40">
+<button class="w-14 h-14 bg-primary-container rounded-full shadow-[0_4px_20px_rgba(233,69,96,0.5)] flex items-center justify-center text-on-primary-container active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-3xl" data-icon="add_comment">add_comment</span>
+</button>
+</div>
+<script>
+        // Simple micro-interaction for tab switching (visual only)
+        const tabButtons = document.querySelectorAll('button.flex-none');
+        tabButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                tabButtons.forEach(b => {
+                    b.classList.remove('bg-primary-container', 'text-on-primary-container', 'shadow-[0_0_15px_rgba(252,83,109,0.3)]', 'border-primary-container');
+                    b.classList.add('bg-surface-container', 'text-on-surface-variant', 'border-outline-variant');
+                });
+                btn.classList.add('bg-primary-container', 'text-on-primary-container', 'shadow-[0_0_15px_rgba(252,83,109,0.3)]', 'border-primary-container');
+                btn.classList.remove('bg-surface-container', 'text-on-surface-variant', 'border-outline-variant');
+            });
+        });
+
+        // Add a slight scroll parallax effect to fixture cards
+        window.addEventListener('scroll', () => {
+            const cards = document.querySelectorAll('.group');
+            cards.forEach(card => {
+                const speed = 0.05;
+                const rect = card.getBoundingClientRect();
+                const visible = rect.top < window.innerHeight && rect.bottom > 0;
+                if (visible) {
+                    const shift = (rect.top - window.innerHeight / 2) * speed;
+                    card.style.transform = `translateY(${shift}px)`;
+                }
+            });
+        });
+    </script>
+</body></html>

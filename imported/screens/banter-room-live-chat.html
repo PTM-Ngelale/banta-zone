@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Archivo+Narrow:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#28283d",
+                        "inverse-on-surface": "#2f2e43",
+                        "on-tertiary-fixed-variant": "#3b4665",
+                        "primary-container": "#fc536d",
+                        "on-surface-variant": "#e2bebf",
+                        "primary-fixed-dim": "#ffb2b7",
+                        "on-error-container": "#ffdad6",
+                        "error": "#ffb4ab",
+                        "primary-fixed": "#ffdadb",
+                        "surface-tint": "#ffb2b7",
+                        "on-error": "#690005",
+                        "surface-container": "#1e1e32",
+                        "tertiary": "#bbc5eb",
+                        "surface-variant": "#333348",
+                        "secondary-fixed": "#d5e3ff",
+                        "secondary-fixed-dim": "#a9c8fc",
+                        "on-secondary-container": "#9bbaee",
+                        "on-tertiary": "#252f4d",
+                        "on-primary-container": "#5b0017",
+                        "on-primary-fixed-variant": "#91002b",
+                        "surface-container-lowest": "#0c0c1f",
+                        "inverse-primary": "#b71d3f",
+                        "tertiary-fixed-dim": "#bbc5eb",
+                        "primary": "#ffb2b7",
+                        "outline-variant": "#5a4042",
+                        "on-primary-fixed": "#40000e",
+                        "surface-bright": "#37374d",
+                        "on-secondary-fixed-variant": "#274774",
+                        "inverse-surface": "#e2e0fc",
+                        "on-tertiary-fixed": "#0f1a37",
+                        "surface-container-highest": "#333348",
+                        "on-primary": "#67001c",
+                        "on-secondary": "#09305c",
+                        "secondary": "#a9c8fc",
+                        "on-tertiary-container": "#1e2946",
+                        "on-secondary-fixed": "#001b3c",
+                        "on-background": "#e2e0fc",
+                        "background": "#111125",
+                        "error-container": "#93000a",
+                        "on-surface": "#e2e0fc",
+                        "surface-container-low": "#1a1a2e",
+                        "surface": "#111125",
+                        "tertiary-container": "#8590b3",
+                        "tertiary-fixed": "#dae1ff",
+                        "surface-dim": "#111125",
+                        "secondary-container": "#294a77",
+                        "outline": "#a9898a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit": "4px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "gutter": "12px",
+                        "container-margin": "16px",
+                        "lg": "24px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Archivo Narrow"],
+                        "body-lg": ["Archivo Narrow"],
+                        "headline-md": ["Anton"],
+                        "headline-lg": ["Anton"],
+                        "body-md": ["Archivo Narrow"],
+                        "label-lg": ["Archivo Narrow"],
+                        "display": ["Anton"],
+                        "title-lg": ["Archivo Narrow"],
+                        "headline-lg-mobile": ["Anton"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "26px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "36px", "letterSpacing": "0.03em", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "22px", "fontWeight": "400"}],
+                        "label-lg": ["14px", {"lineHeight": "18px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "display": ["48px", {"lineHeight": "48px", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                        "title-lg": ["20px", {"lineHeight": "24px", "fontWeight": "700"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "32px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .chat-scroll::-webkit-scrollbar { width: 0px; background: transparent; }
+        .neon-glow-primary { box-shadow: 0 0 15px rgba(233, 69, 96, 0.3); }
+        .glass-dark { background: rgba(22, 33, 62, 0.85); backdrop-filter: blur(12px); }
+        .away-gradient { background: linear-gradient(135deg, #294a77 0%, #1a1a2e 100%); }
+        .home-gradient { background: linear-gradient(135deg, #09305c 0%, #111125 100%); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md overflow-hidden selection:bg-primary selection:text-on-primary">
+<!-- TopAppBar (Shared Component Logic) -->
+<header class="fixed top-0 w-full z-50 flex items-center justify-between px-md h-16 bg-background/80 backdrop-blur-md border-b border-surface-variant dark:border-outline-variant">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">arrow_back</span>
+<h1 class="font-display text-display text-primary-container tracking-tighter italic text-[24px]">BANTAZONE</h1>
+</div>
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary">local_fire_department</span>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-primary">
+<img alt="User" class="w-full h-full object-cover" data-alt="A high-contrast profile avatar placeholder for a football fan app, featuring a stylized silhouette against a dark navy and neon red background. The lighting is dramatic and moody, with sharp edges and a digital aesthetic that fits a high-energy sports social platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjLuLVJDs2KwELPRrMgUbu5MonrOXBwJ2XIH47P-8ZoKS1dE4b9-RbDHA2AstldegCYYYdLtae12ROL2zw-AMEi6wlnQ0Gi58QDmnrMVqLqCYgpsEofDB23uDfuCEf0hutbqbCi_5fJKjRKoX8xIsfHIqEqkULFATF673Q_xtPsNEQpg7_2f7VgajdD1umnn3zQ627QpYZzzYmtPwEIAekFQC_xE3AP0intfssTRPrid3rloDt9YVbkHdYvNJeJNTIAawoY6iJmQQT"/>
+</div>
+</div>
+</header>
+<!-- Pinned Score Ticker -->
+<div class="fixed top-16 left-0 w-full z-40 glass-dark border-b border-outline-variant px-md py-sm flex justify-between items-center h-20">
+<div class="flex flex-col items-center flex-1">
+<span class="font-headline-md text-headline-md text-on-surface">NIG</span>
+<span class="font-label-sm text-label-sm text-outline">Super Eagles</span>
+</div>
+<div class="flex flex-col items-center px-lg bg-surface-container-highest rounded-xl py-xs border border-primary/20 shadow-lg">
+<div class="flex items-center gap-md">
+<span class="font-display text-[32px] text-primary">2</span>
+<span class="font-display text-[24px] text-outline-variant text-primary">-</span>
+<span class="font-display text-[32px] text-on-surface">1</span>
+</div>
+<div class="flex items-center gap-xs">
+<div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div>
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-widest">Live 78'</span>
+</div>
+</div>
+<div class="flex flex-col items-center flex-1">
+<span class="font-headline-md text-headline-md text-on-surface">GHA</span>
+<span class="font-label-sm text-label-sm text-outline">Black Stars</span>
+</div>
+</div>
+<!-- Main Chat Canvas -->
+<main class="h-screen pt-[144px] pb-32 overflow-y-auto chat-scroll px-md space-y-lg flex flex-col">
+<!-- Divider: System Msg -->
+<div class="flex justify-center my-md">
+<span class="px-md py-xs rounded-full bg-surface-container-high text-outline font-label-sm text-label-sm uppercase tracking-tighter">Banter Heats Up 🔥</span>
+</div>
+<!-- Home Fan Message (Left) -->
+<div class="flex flex-col items-start max-w-[85%] group">
+<div class="flex items-center gap-xs mb-xs">
+<span class="font-label-lg text-label-lg text-secondary font-bold">Olu_Striker</span>
+<span class="font-label-sm text-label-sm text-outline">76'</span>
+</div>
+<div class="home-gradient border border-secondary-container p-md rounded-xl rounded-tl-none relative shadow-sm">
+<p class="font-body-md text-body-md text-on-surface">This goal was world class! Ghana defense is sleeping 😴⚽️</p>
+<div class="absolute -right-2 -bottom-2 flex gap-xs">
+<div class="bg-surface-container-highest border border-outline-variant px-xs rounded-full flex items-center gap-xs">
+<span class="text-[10px]">🔥</span>
+<span class="font-label-sm text-label-sm text-primary">12</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Away Fan Message (Right) -->
+<div class="flex flex-col items-end max-w-[85%] self-end group">
+<div class="flex items-center gap-xs mb-xs">
+<span class="font-label-sm text-label-sm text-outline">77'</span>
+<span class="font-label-lg text-label-lg text-tertiary-container font-bold">Kojo_Goal</span>
+</div>
+<div class="away-gradient border border-outline-variant p-md rounded-xl rounded-tr-none relative shadow-sm">
+<p class="font-body-md text-body-md text-on-surface">Pure luck. We're coming back in the last 10 mins. Just watch! 🇬🇭🔥</p>
+<div class="absolute -left-2 -bottom-2 flex gap-xs">
+<div class="bg-surface-container-highest border border-outline-variant px-xs rounded-full flex items-center gap-xs">
+<span class="text-[10px]">🤡</span>
+<span class="font-label-sm text-label-sm text-secondary">4</span>
+</div>
+</div>
+</div>
+</div>
+<!-- System Alert: VAR -->
+<div class="w-full bg-primary-container/20 border-y border-primary/30 py-sm flex items-center justify-center gap-md">
+<span class="material-symbols-outlined text-primary text-[18px]">videocam</span>
+<span class="font-headline-md text-headline-md text-[14px] uppercase tracking-widest text-primary italic">VAR Reviewing Penalty...</span>
+</div>
+<!-- Home Fan Message (Left) -->
+<div class="flex flex-col items-start max-w-[85%]">
+<div class="flex items-center gap-xs mb-xs">
+<span class="font-label-lg text-label-lg text-secondary font-bold">NaijaKing</span>
+<span class="font-label-sm text-label-sm text-outline">78'</span>
+</div>
+<div class="home-gradient border border-secondary-container p-md rounded-xl rounded-tl-none shadow-sm">
+<p class="font-body-md text-body-md text-on-surface">VAR please! That's a clear foul. We need the 3-1 gap now.</p>
+</div>
+</div>
+<!-- Away Fan Message (Right) -->
+<div class="flex flex-col items-end max-w-[85%] self-end">
+<div class="flex items-center gap-xs mb-xs">
+<span class="font-label-sm text-label-sm text-outline">78'</span>
+<span class="font-label-lg text-label-lg text-tertiary-container font-bold">AccraBoy</span>
+</div>
+<div class="away-gradient border border-outline-variant p-md rounded-xl rounded-tr-none shadow-sm">
+<p class="font-body-md text-body-md text-on-surface">Dreaming. Clear dive! Give him a yellow card already 🟨</p>
+</div>
+</div>
+</main>
+<!-- Footer Controls -->
+<footer class="fixed bottom-0 left-0 w-full z-50 flex flex-col glass-dark border-t border-outline-variant">
+<!-- Emoji Reaction Bar -->
+<div class="flex justify-around items-center py-sm px-md gap-sm overflow-x-auto no-scrollbar border-b border-surface-variant/50">
+<button class="bg-surface-container-high hover:bg-primary-container transition-colors p-xs px-sm rounded-full flex items-center gap-xs">
+<span>😂</span>
+<span class="font-label-sm text-label-sm">Banter</span>
+</button>
+<button class="bg-surface-container-high hover:bg-primary-container transition-colors p-xs px-sm rounded-full flex items-center gap-xs">
+<span>🔥</span>
+<span class="font-label-sm text-label-sm">Cooked</span>
+</button>
+<button class="bg-surface-container-high hover:bg-primary-container transition-colors p-xs px-sm rounded-full flex items-center gap-xs">
+<span>👀</span>
+<span class="font-label-sm text-label-sm">Watch</span>
+</button>
+<button class="bg-surface-container-high hover:bg-primary-container transition-colors p-xs px-sm rounded-full flex items-center gap-xs">
+<span>🤫</span>
+<span class="font-label-sm text-label-sm">L</span>
+</button>
+<button class="bg-surface-container-high hover:bg-primary-container transition-colors p-xs px-sm rounded-full flex items-center gap-xs">
+<span>🏆</span>
+<span class="font-label-sm text-label-sm">King</span>
+</button>
+</div>
+<!-- Message Input -->
+<div class="flex items-center p-md gap-md pb-safe">
+<div class="flex-1 bg-surface-container border border-outline-variant rounded-xl flex items-center px-md py-sm focus-within:border-primary transition-all">
+<input class="bg-transparent border-none focus:ring-0 text-on-surface w-full placeholder:text-outline font-body-md" placeholder="Drop your banter..." type="text"/>
+<button class="text-primary hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">sentiment_satisfied</span>
+</button>
+</div>
+<button class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-on-primary-container shadow-lg active:scale-90 transition-transform">
+<span class="material-symbols-outlined font-bold" style="font-variation-settings: 'FILL' 1;">send</span>
+</button>
+</div>
+</footer>
+<!-- Interactive Layer -->
+<div class="hidden fixed top-0 left-0 w-full h-full z-[100] pointer-events-none bg-primary/10 flex items-center justify-center" id="goal-alert">
+<div class="font-display text-[80px] text-primary rotate-[-10deg] animate-bounce italic drop-shadow-2xl">GOOOOAL!</div>
+</div>
+<script>
+        // Micro-interaction: Scroll to bottom on load
+        window.onload = () => {
+            const chatMain = document.querySelector('main');
+            chatMain.scrollTop = chatMain.scrollHeight;
+        };
+
+        // Simulating some activity
+        const input = document.querySelector('input');
+        const sendBtn = document.querySelector('button.bg-primary');
+        
+        sendBtn.addEventListener('click', () => {
+            if(input.value.trim() !== '') {
+                const message = input.value;
+                input.value = '';
+                // Append logic would go here in a real app
+                console.log("Message sent:", message);
+            }
+        });
+
+        // Background Goal Effect Trigger
+        function triggerGoal() {
+            const alert = document.getElementById('goal-alert');
+            alert.classList.remove('hidden');
+            setTimeout(() => alert.classList.add('hidden'), 3000);
+        }
+        
+        // Randomly trigger for demo feel
+        // setTimeout(triggerGoal, 5000);
+    </script>
+</body></html>

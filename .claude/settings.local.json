@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude mcp *)",
+      "Bash(curl *)",
+      "Bash(python3 -c \"import sys,json; data=json.load\\(sys.stdin\\); projects=json.loads\\(data['result']['content'][0]['text']\\)['projects']; [print\\(f\\\\\"  name: {p.get\\('name',''\\)}\\\\n  title: {p.get\\('title',''\\)}\\\\n  updateTime: {p.get\\('updateTime',''\\)}\\\\n  deviceType: {p.get\\('deviceType',''\\)}\\\\n  projectType: {p.get\\('projectType',''\\)}\\\\n  ---\\\\\"\\) for p in projects]\")",
+      "Bash(node -e \"let d=''; process.stdin.on\\('data',c=>d+=c\\); process.stdin.on\\('end',\\(\\)=>{ const r=JSON.parse\\(d\\); const p=JSON.parse\\(r.result.content[0].text\\); p.projects.forEach\\(\\(proj,i\\)=>{ console.log\\(i+1+'. '+proj.title\\); console.log\\('   ID: '+proj.name\\); console.log\\('   Last modified: '+proj.updateTime\\); console.log\\('   Type: '+proj.projectType+' | Device: '+proj.deviceType\\); console.log\\(\\); }\\); }\\);\")",
+      "Bash(node -e \"let d=''; process.stdin.on\\('data',c=>d+=c\\); process.stdin.on\\('end',\\(\\)=>{ const r=JSON.parse\\(d\\); r.result.tools.forEach\\(t=>console.log\\(t.name+' — '+t.description.split\\('\\\\n'\\)[0]\\)\\); }\\);\")",
+      "Bash(node -e \"let d=''; process.stdin.on\\('data',c=>d+=c\\); process.stdin.on\\('end',\\(\\)=>{ const r=JSON.parse\\(d\\); const t=r.result.tools.find\\(x=>x.name==='list_screens'\\); console.log\\(JSON.stringify\\(t.inputSchema,null,2\\)\\); }\\);\")",
+      "Bash(node -e \"let d=''; process.stdin.on\\('data',c=>d+=c\\); process.stdin.on\\('end',\\(\\)=>{ const r=JSON.parse\\(d\\); const screens=JSON.parse\\(r.result.content[0].text\\); require\\('fs'\\).writeFileSync\\('C:/Users/NANO/Desktop/Passion Projects/banta-zone/imported/screens-manifest.json', JSON.stringify\\(screens,null,2\\)\\); console.log\\('manifest saved'\\); }\\);\")",
+      "Bash(node *)",
+      "Bash(npx --yes *)",
+      "Bash(npm install *)",
+      "Bash(cd *)",
+      "Bash(npx create-expo-app@latest . --template blank-typescript)",
+      "Bash(echo \"exit: $?\")"
+    ]
+  }
+}

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>BantaZone Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Archivo+Narrow:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#28283d",
+                    "inverse-on-surface": "#2f2e43",
+                    "on-tertiary-fixed-variant": "#3b4665",
+                    "primary-container": "#fc536d",
+                    "on-surface-variant": "#e2bebf",
+                    "primary-fixed-dim": "#ffb2b7",
+                    "on-error-container": "#ffdad6",
+                    "error": "#ffb4ab",
+                    "primary-fixed": "#ffdadb",
+                    "surface-tint": "#ffb2b7",
+                    "on-error": "#690005",
+                    "surface-container": "#1e1e32",
+                    "tertiary": "#bbc5eb",
+                    "surface-variant": "#333348",
+                    "secondary-fixed": "#d5e3ff",
+                    "secondary-fixed-dim": "#a9c8fc",
+                    "on-secondary-container": "#9bbaee",
+                    "on-tertiary": "#252f4d",
+                    "on-primary-container": "#5b0017",
+                    "on-primary-fixed-variant": "#91002b",
+                    "surface-container-lowest": "#0c0c1f",
+                    "inverse-primary": "#b71d3f",
+                    "tertiary-fixed-dim": "#bbc5eb",
+                    "primary": "#ffb2b7",
+                    "outline-variant": "#5a4042",
+                    "on-primary-fixed": "#40000e",
+                    "surface-bright": "#37374d",
+                    "on-secondary-fixed-variant": "#274774",
+                    "inverse-surface": "#e2e0fc",
+                    "on-tertiary-fixed": "#0f1a37",
+                    "surface-container-highest": "#333348",
+                    "on-primary": "#67001c",
+                    "on-secondary": "#09305c",
+                    "secondary": "#a9c8fc",
+                    "on-tertiary-container": "#1e2946",
+                    "on-secondary-fixed": "#001b3c",
+                    "on-background": "#e2e0fc",
+                    "background": "#111125",
+                    "error-container": "#93000a",
+                    "on-surface": "#e2e0fc",
+                    "surface-container-low": "#1a1a2e",
+                    "surface": "#111125",
+                    "tertiary-container": "#8590b3",
+                    "tertiary-fixed": "#dae1ff",
+                    "surface-dim": "#111125",
+                    "secondary-container": "#294a77",
+                    "outline": "#a9898a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "unit": "4px",
+                    "xl": "32px",
+                    "md": "16px",
+                    "sm": "8px",
+                    "gutter": "12px",
+                    "container-margin": "16px",
+                    "lg": "24px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Archivo Narrow"],
+                    "body-lg": ["Archivo Narrow"],
+                    "headline-md": ["Anton"],
+                    "headline-lg": ["Anton"],
+                    "body-md": ["Archivo Narrow"],
+                    "label-lg": ["Archivo Narrow"],
+                    "display": ["Anton"],
+                    "title-lg": ["Archivo Narrow"],
+                    "headline-lg-mobile": ["Anton"]
+            },
+            "fontSize": {
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "26px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "36px", "letterSpacing": "0.03em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "22px", "fontWeight": "400"}],
+                    "label-lg": ["14px", {"lineHeight": "18px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display": ["48px", {"lineHeight": "48px", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                    "title-lg": ["20px", {"lineHeight": "24px", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "32px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #111125;
+            color: #e2e0fc;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+        .stadium-gradient {
+            background: linear-gradient(180deg, rgba(233, 69, 96, 0.15) 0%, rgba(17, 17, 37, 0) 100%);
+        }
+        .neon-glow {
+            box-shadow: 0 0 15px rgba(233, 69, 96, 0.3);
+        }
+        .glass-card {
+            background: rgba(22, 33, 62, 0.8);
+            backdrop-filter: blur(8px);
+            border: 1px solid #252545;
+        }
+        .active-tab-glow {
+            box-shadow: 0 -4px 12px rgba(233, 69, 96, 0.2);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="flex justify-center">
+<!-- Mobile Container (390x844 approx) -->
+<div class="relative w-full max-w-[390px] min-h-screen bg-background flex flex-col pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex items-center justify-between px-md h-16 bg-background/80 backdrop-blur-md border-b border-surface-variant dark:border-outline-variant">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container">
+<img alt="User" class="w-full h-full object-cover" data-alt="A close-up portrait of a confident young football fan with colorful face paint in a vibrant, stadium-inspired setting. The lighting is dramatic and nocturnal, with neon red and blue highlights reflecting off the subject's skin. The overall aesthetic is energetic and modern, capturing the intense atmosphere of a high-stakes football match night." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDv0SHvjrT967qKT7VsGz0SqcEMG5avoXoTnWxpxOapgr2v4nULkKsaVVWARJJW3y0fH1biXG0ACg8hEAGK2ysIF_p4dkYLkdBMRO9ZORz2emMmvllyddu68kQ6yGhsajW5lp8mJAvpneIs7Z6kfbplKj3AknzRwTXVbf3fruGTozVj1bnSST9WiexS3aYZSMgANEevzJlhRcIo2W_MbOalS6PsDgYvrUBkhZBGOwMTg3Dj3qzcuPzW1I7-c7_hrhu9vU8wHMOHBnA6"/>
+</div>
+</div>
+<h1 class="font-display text-display text-primary-container tracking-tighter italic text-[24px]">BANTAZONE</h1>
+<div class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-container-high transition-colors active:scale-95 duration-100">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 mt-16 px-container-margin pt-md space-y-lg">
+<!-- Hero Profile Section -->
+<section class="stadium-gradient rounded-xl p-lg flex flex-col items-center text-center space-y-sm relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1 bg-primary-container"></div>
+<div class="w-24 h-24 rounded-full border-4 border-primary-container p-1 neon-glow mb-sm">
+<img alt="Profile" class="w-full h-full rounded-full object-cover" data-alt="A highly detailed professional avatar of a young woman wearing a modern, stylized football jersey. The background is a blurred stadium at night with intense red floodlights and atmospheric smoke. The image uses a high-contrast dark mode aesthetic with sharp focus on the subject and vibrant neon red accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCT0USGfBHkCo7GJAPbRRtJbbtCr0kPRP25ayS4QCRbioqwFnHRgkPMJCXUA3rhf3ZUX7q6X3Q9kbKpAP4C0XVUeftUnWM03qeSZNvA_cl0wwWaHuP9v022vf-KrptXXlr-yfwlDxykqKPtmhg3yQJWmpiJZMYf0-srUTNmzd287flmzIjBZ07EuOCjOMC6e4BT3_RseArYbMx-s_E1XTgdkL0CEGcunOYix3TOS6YlTDK0w129Jl-nbwmMW2xS0-nVS5S8-rdmAT3E"/>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface uppercase tracking-tight">KWA-ZULU KING</h2>
+<div class="flex items-center gap-xs bg-surface-container-high px-sm py-xs rounded-full border border-outline-variant">
+<span class="material-symbols-outlined text-[16px] text-[#FFD700]">verified</span>
+<span class="font-label-lg text-label-lg text-secondary">CHELSEA FC SUPPORTER</span>
+</div>
+</section>
+<!-- Stats Grid (Bento Style) -->
+<section class="grid grid-cols-2 gap-sm">
+<!-- Banter Score -->
+<div class="glass-card rounded-xl p-md flex flex-col justify-between min-h-[120px] relative overflow-hidden">
+<div class="flex justify-between items-start">
+<span class="font-label-lg text-label-lg text-on-surface-variant uppercase">Banter Score</span>
+<span class="material-symbols-outlined text-primary-container">trending_up</span>
+</div>
+<div class="mt-auto">
+<p class="font-display text-display text-[40px] text-primary leading-none">12.4K</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant opacity-70">Top 1% this week</p>
+</div>
+<div class="absolute -bottom-2 -right-2 opacity-10">
+<span class="material-symbols-outlined text-[80px]" style="font-variation-settings: 'FILL' 1;">forum</span>
+</div>
+</div>
+<!-- Win Streak -->
+<div class="glass-card rounded-xl p-md flex flex-col justify-between min-h-[120px] bg-gradient-to-br from-surface-container to-secondary-container/20">
+<div class="flex justify-between items-start">
+<span class="font-label-lg text-label-lg text-on-surface-variant uppercase">Streak</span>
+<span class="material-symbols-outlined text-secondary">bolt</span>
+</div>
+<div class="mt-auto">
+<p class="font-display text-display text-[40px] text-secondary leading-none">12</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant opacity-70">Roasts won in a row</p>
+</div>
+</div>
+<!-- Global Rank -->
+<div class="col-span-2 glass-card rounded-xl p-md flex items-center justify-between">
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 rounded-lg bg-primary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-container text-[32px]">emoji_events</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Global Ranking</p>
+<p class="font-title-lg text-title-lg text-on-surface">#420 WORLDWIDE</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</div>
+</section>
+<!-- Earned Badges Section -->
+<section class="space-y-sm">
+<div class="flex justify-between items-center px-xs">
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface">Earned Badges</h3>
+<button class="font-label-lg text-label-lg text-primary-container">VIEW ALL</button>
+</div>
+<div class="glass-card rounded-xl p-md grid grid-cols-4 gap-sm">
+<!-- Badge 1 -->
+<div class="flex flex-col items-center gap-xs">
+<div class="w-14 h-14 rounded-full bg-surface-container-highest border border-outline-variant flex items-center justify-center group active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-primary text-[28px]" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+</div>
+<span class="font-label-sm text-label-sm text-center leading-tight">Elite Roaster</span>
+</div>
+<!-- Badge 2 -->
+<div class="flex flex-col items-center gap-xs">
+<div class="w-14 h-14 rounded-full bg-surface-container-highest border border-outline-variant flex items-center justify-center group active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-secondary text-[28px]" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+<span class="font-label-sm text-label-sm text-center leading-tight">100+ Wins</span>
+</div>
+<!-- Badge 3 -->
+<div class="flex flex-col items-center gap-xs">
+<div class="w-14 h-14 rounded-full bg-surface-container-highest border border-outline-variant flex items-center justify-center group active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[#00D1FF] text-[28px]" style="font-variation-settings: 'FILL' 1;">sports_soccer</span>
+</div>
+<span class="font-label-sm text-label-sm text-center leading-tight">Goal Guru</span>
+</div>
+<!-- Badge 4 -->
+<div class="flex flex-col items-center gap-xs">
+<div class="w-14 h-14 rounded-full bg-surface-container-highest border border-outline-variant flex items-center justify-center opacity-40">
+<span class="material-symbols-outlined text-on-surface-variant text-[28px]">lock</span>
+</div>
+<span class="font-label-sm text-label-sm text-center leading-tight text-on-surface-variant">Locked</span>
+</div>
+</div>
+</section>
+<!-- Recent Activity / Rooms -->
+<section class="space-y-sm">
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface px-xs">Top Performance</h3>
+<div class="glass-card rounded-xl p-md space-y-md">
+<div class="flex items-center justify-between border-b border-outline-variant pb-sm">
+<div class="flex items-center gap-sm">
+<div class="w-2 h-2 rounded-full bg-primary-container"></div>
+<p class="font-body-md text-body-md text-on-surface">EPL Matchday 12 Banter Room</p>
+</div>
+<span class="font-label-lg text-label-lg text-primary">+250 pts</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-sm">
+<div class="w-2 h-2 rounded-full bg-secondary"></div>
+<p class="font-body-md text-body-md text-on-surface">Predictions Masterclass</p>
+</div>
+<span class="font-label-lg text-label-lg text-secondary">+120 pts</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-container-margin pb-safe h-20 bg-surface-container border-t border-outline-variant shadow-[0_-4px_12px_rgba(233,69,96,0.1)]">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">sports_soccer</span>
+<span class="font-label-sm text-label-sm">Hub</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">forum</span>
+<span class="font-label-sm text-label-sm">Banter</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">groups</span>
+<span class="font-label-sm text-label-sm">Rooms</span>
+</a>
+<!-- Active State: Profile -->
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-sm py-xs active:scale-90 transition-transform active-tab-glow" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</a>
+</nav>
+</div>
+<script>
+        // Micro-interaction for cards
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('touchstart', () => {
+                card.style.transform = 'scale(0.98)';
+                card.style.transition = 'transform 0.1s ease';
+            });
+            card.addEventListener('touchend', () => {
+                card.style.transform = 'scale(1)';
+            });
+        });
+
+        // Simple score ticker logic (cosmetic)
+        const scoreElement = document.querySelector('.font-display.text-primary');
+        if (scoreElement) {
+            let currentScore = 12400;
+            setInterval(() => {
+                if (Math.random() > 0.8) {
+                    currentScore += Math.floor(Math.random() * 5);
+                    scoreElement.innerText = (currentScore / 1000).toFixed(1) + 'K';
+                }
+            }, 3000);
+        }
+    </script>
+</body></html>

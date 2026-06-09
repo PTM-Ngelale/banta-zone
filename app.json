@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "BantaZone",
+    "slug": "banta-zone",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "bantazone",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#111125"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.bantazone.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#111125"
+      },
+      "package": "com.bantazone.app",
+      "softwareKeyboardLayoutMode": "pan"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#111125",
+          "resizeMode": "contain"
+        }
+      ],
+      "expo-asset"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
